@@ -1,1 +1,0 @@
-import f from'fs';let s=''+f.readFileSync(0),k=x=>(x.split`\t`[1]||'').replace(/\d+/g,m=>'0'+(m=BigInt(m)+'').replace(/./g,'~')+m);s&&console.log('%s',s.replace(/\n$/,'').split`\n`.sort((a,b)=>(a=k(a))<(b=k(b))?-1:a>b).join`\n`)
